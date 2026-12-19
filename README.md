@@ -25,3 +25,8 @@ This project analyzes hospital data using Microsoft Power BI and presents useful
 
 ## Project Objective
 To explore hospital data and understand patient information, appointments, and billing through data analytics.
+
+
+## Dashboard Preview
+
+![CityCare Dashboard](CityCare_Dashboard.png)
